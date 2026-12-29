@@ -1,0 +1,23 @@
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#140d29;color:#fff3dc;font:700 16px/1.5 "Grandstander","Trebuchet MS",sans-serif;color-scheme:dark;overflow-x:clip}
+#stage{background:#140d29}
+canvas#game{display:block;width:100%;aspect-ratio:16/9;touch-action:none}
+.board header,.board #under,.board #tray{display:none}
+.board{overflow:hidden}.board canvas#game{width:100vw;height:100vh}
+body:not(.board) main{max-width:min(1240px,calc((100vh - 170px)*1.78));min-width:min(100%,340px);margin:auto;padding:12px 16px 32px}
+header{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:10px}
+h1{font:400 34px/1.05 "Bagel Fat One",sans-serif;color:#ffc72e;margin:0 auto 0 0}
+header button,header select{font:inherit;color:inherit;background:#5a4bb0;border:0;border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer}
+header #solo{background:#ffc72e;color:#2b1b3d}
+header button:hover{filter:brightness(1.15)}
+:focus-visible{outline:3px solid #ffc72e;outline-offset:2px}
+#tray{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));background:#271c50;border-radius:0 0 14px 14px;padding:8px}
+#tray button{background:none;border:0;padding:0;cursor:grab;touch-action:none;transition:opacity .15s}
+#tray canvas{width:100%;max-width:58px;display:block;margin:auto;pointer-events:none}
+#tray .out{opacity:.22}
+#under{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:6px 32px;padding-top:16px}
+#under p{margin:0}#under b{color:#ffc72e;font-weight:400}
+#stage:fullscreen{display:flex;flex-direction:column;justify-content:center;align-items:center}
+#stage:fullscreen canvas#game{width:min(100vw,calc((100vh - 76px)*16/9))}
+#stage:fullscreen #tray{width:min(100vw,calc((100vh - 76px)*16/9));height:74px}

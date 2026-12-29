@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hush Manor</title>
+<meta name="claude:search" content="A playable prototype of Hush Manor, a silly treasure heist game for a tabletop touchscreen. One to four robots climb ten floors of a mansion seen from above, carry every treasure to a hatch, and tiptoe past the Gulp, a wobbly black hole with tendril arms that hunts by sound. Drag toy robots and ships onto the board or use the arrow keys.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+<body>
+<main>
+<header><h1>Hush Manor</h1><select id="floor" aria-label="Starting floor"></select><button id="solo">Play solo</button><button id="full">Full screen</button><button id="mute">Sound off</button></header>
+<div id="stage"><canvas id="game" aria-label="The mansion, seen from above"></canvas><div id="tray" aria-label="Pieces to drag onto the board"></div></div>
+<div id="under">
+<p><b>Move.</b> After setup, press anywhere and your robot is placed there; your player walks to it. Press close to your player to creep quietly. Arrow keys work too, with Shift to creep.</p>
+<p><b>Steal.</b> Bring every treasure to the hatch in the Hall to reach the next floor. Bigger hauls earn a bonus, but they are slow and loud.</p>
+<p><b>Listen.</b> The Gulp hears every step. The faster its arms wave, the madder it is. Creep, stand still or split up to calm it down.</p>
+<p><b>Ships.</b> Drag one onto the board. Pink sounds a siren that lures the Gulp, yellow lights the whole floor, purple sends every Gulp to sleep, and orange makes everyone run faster. Each needs one minute to recharge.</p>
+</div>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+node_modules
+dist
+demo
+*.webapp.zip
+public/model.tflite

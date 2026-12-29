@@ -1,0 +1,23 @@
+{
+  "name": "hush-manor",
+  "private": true,
+  "version": "0.12.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test test/*.test.ts",
+    "build": "tsc && vite build",
+    "demo": "npm run build && node scripts/inline.mjs",
+    "pack": "npm run build && web-pack dist --name \"Hush Manor\" -o hush-manor.webapp.zip"
+  },
+  "dependencies": {
+    "@board.fun/web-sdk": "^1.0.0-beta.6.1",
+    "@fontsource/bagel-fat-one": "^6.0.1",
+    "@fontsource/grandstander": "^6.0.1"
+  },
+  "devDependencies": {
+    "@board.fun/web-pack": "^1.0.0-beta.3",
+    "typescript": "~5.6",
+    "vite": "^6.4.6"
+  }
+}
